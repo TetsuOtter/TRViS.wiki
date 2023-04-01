@@ -89,22 +89,15 @@ https://github.com/TetsuOtter/TRViS/blob/main/TRViS.IO.Tests/Resources/db.sample
 一つのWork Groupに対して、複数のWorkを含めることができます。
 (一つのWorkは、複数のWork Groupに所属することはできません)
 
-### Name
-
-Work Groupの名前です。
-文字列型で、1文字以上である必要があります。
-このプロパティは**省略できません**。
-
-### DBVersion
-
-データベース構造のバージョンを表す数字です。
-整数値で、通常は1以上です。
-このプロパティは省略可能です。
-
-### Works
-
-このWork Groupに所属する[Work](#Work)の配列です。
-このプロパティは**省略できません**。
+- `Name`  
+  Work Groupの名前です。文字列型で、1文字以上である必要があります。  
+  このプロパティは**省略できません**。
+- `DBVersion`  
+  データベース構造のバージョンを表す数字です。整数値で、通常は1以上です。  
+  このプロパティは省略可能です。
+- `Works`  
+  このWork Groupに所属する[Work](#Work)の配列です。  
+  このプロパティは**省略できません**。
 
 ## Work
 
