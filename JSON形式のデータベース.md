@@ -231,6 +231,12 @@ https://github.com/TetsuOtter/TRViS/blob/main/TRViS.IO.Tests/Resources/db.sample
 SQLite形式のデータの場合は `Location_m` でのソートが行われますが、このJSON形式の場合は **記述した順にそのまま表示** されます。  
 ただし、Location周りで変な値が設定されていると、Locationを使用する機能がバグる可能性があります。順番や設定値には十分お気をつけください。
 
+![Screenshot 2023-10-22 at 2 00 25](https://github.com/TetsuOtter/TRViS/assets/31824852/12684aaf-9dd7-4898-9fe6-1950281847e6)
+
+![Screenshot 2023-10-22 at 2 00 50](https://github.com/TetsuOtter/TRViS/assets/31824852/5ba1c79d-0eb5-474c-9f4e-83dd99f7fd50)
+
+![Screenshot 2023-10-22 at 2 01 12](https://github.com/TetsuOtter/TRViS/assets/31824852/c3426646-92e4-4236-8733-d695b621d4eb)
+
 - `StationName` (例: `東京`)  
   駅名です。文字列型で、1文字以上、全角4文字以下である必要があります。半角でどうなるかは分かりません。  
   このプロパティは**省略できません**。
