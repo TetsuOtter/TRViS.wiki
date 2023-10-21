@@ -109,6 +109,8 @@ https://github.com/TetsuOtter/TRViS/blob/main/TRViS.IO.Tests/Resources/db.sample
 (一つのWorkは、複数のWork Groupに所属することはできません)  
 (一つのTrainは、複数のWorkに所属することはできません)
 
+![Screenshot 2023-10-22 at 1 21 35](https://github.com/TetsuOtter/TRViS/assets/31824852/8c6096f6-fd1a-4820-a5ce-e7808b7ea6a0)
+
 - `Name` (例: `臨B123行路`)  
   このWorkの名前です。文字列型で、1文字以上である必要があります。  
   このプロパティは**省略できません**。
@@ -147,6 +149,10 @@ https://github.com/TetsuOtter/TRViS/blob/main/TRViS.IO.Tests/Resources/db.sample
 一つのTrainに対して、複数のTimetableRowを含めることができます。  
 (一つのTrainは、複数のWorkに所属することはできません)  
 (一つのTimetableRowは、複数のTrainに所属することはできません)
+
+![Screenshot 2023-10-22 at 1 23 37](https://github.com/TetsuOtter/TRViS/assets/31824852/d839140b-eb07-4aa5-847a-a6e3c15c4f29)
+
+![Screenshot 2023-10-22 at 1 24 04](https://github.com/TetsuOtter/TRViS/assets/31824852/2a417f1f-4462-448c-80a2-cae315439f2e)
 
 - `TrainNumber`  (例: `試1234M`)  
   列車番号です。文字列型で、1文字以上である必要があります。  
