@@ -85,9 +85,10 @@ https://github.com/TetsuOtter/TRViS/blob/main/TRViS.IO.Tests/Resources/db.sample
 ## Work Group
 
 乗務員区など、複数行路のまとまりとなるものです。
-一つのJSONファイルに複数のWork Groupを含めることができます。
-一つのWork Groupに対して、複数のWorkを含めることができます。
-(一つのWorkは、複数のWork Groupに所属することはできません)
+
+一つのJSONファイルに複数のWork Groupを含めることができます。  
+一つのWork Groupに対して、複数のWorkを含めることができます。  
+(一つのWorkは、複数のWork Groupに所属することはできません)  
 
 - `Name`  
   Work Groupの名前です。文字列型で、1文字以上である必要があります。  
@@ -102,9 +103,10 @@ https://github.com/TetsuOtter/TRViS/blob/main/TRViS.IO.Tests/Resources/db.sample
 ## Work
 
 一つの行路 (仕業) を表すデータです。
-一つのWork Groupに複数のWorkを含めることができます。
-一つのWorkに対して、複数のTrainを含めることができます。
-(一つのWorkは、複数のWork Groupに所属することはできません)
+
+一つのWork Groupに複数のWorkを含めることができます。  
+一つのWorkに対して、複数のTrainを含めることができます。  
+(一つのWorkは、複数のWork Groupに所属することはできません)  
 (一つのTrainは、複数のWorkに所属することはできません)
 
 - `Name` (例: `臨B123行路`)  
@@ -140,9 +142,10 @@ https://github.com/TetsuOtter/TRViS/blob/main/TRViS.IO.Tests/Resources/db.sample
 ## Train
 
 一つの列車を表すデータです。
-一つのWorkに対して、複数のTrainを含めることができます。
-一つのTrainに対して、複数のTimetableRowを含めることができます。
-(一つのTrainは、複数のWorkに所属することはできません)
+
+一つのWorkに対して、複数のTrainを含めることができます。  
+一つのTrainに対して、複数のTimetableRowを含めることができます。  
+(一つのTrainは、複数のWorkに所属することはできません)  
 (一つのTimetableRowは、複数のTrainに所属することはできません)
 
 - `TrainNumber`  (例: `試1234M`)  
