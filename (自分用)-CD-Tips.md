@@ -11,11 +11,15 @@ Certificate作成時には `iOS Distribution (App Store Connect and Ad Hoc)` を
 ### CODESIGN_PROVISION_NAME_IOS
 
 `dotnet publish` 時に `CodesignProvision` に指定する内容。
-(Provisioning Profileの名前)
+(Provisioning Profileの `Name`)
+
+Provisioning Profileは、一旦設定を作成したらCertificateを更新後に再ダウンロードするだけなので、名前が変わることはない。
+したがって、何かない限りこのフィールドは更新しない。
 
 ### P12_FILE_BASE64
 
 使用するCertificateをP12形式にしたもの をBASE64で文字列化したもの
+一旦macにインストールした後、KeyChainのMy CertificatesタブからExportする
 
 含めるCertificateは1つだけ
 - iOS Distribution (`CODESIGN_KEY_NAME_IOS` で指定したもの)
