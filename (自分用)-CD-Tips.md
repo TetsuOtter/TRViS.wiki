@@ -1,6 +1,35 @@
 ## iOS 公開
 
-(準備中)
+### CODESIGN_KEY_NAME_IOS
+
+`dotnet publish` 時に `CodesignKey` に指定する内容。
+(Distribution Keyの名前)
+Certificate作成時には `iOS Distribution (App Store Connect and Ad Hoc)` を選択する。Apple Distributionでも良いかもしれない。
+
+`iPhone Distribution: Taro Tanaka (ABCDEFG123456)` みたいなのを指定することになる。
+
+### CODESIGN_PROVISION_NAME_IOS
+
+`dotnet publish` 時に `CodesignProvision` に指定する内容。
+(Provisioning Profileの名前)
+
+### P12_FILE_BASE64
+
+使用するCertificateをP12形式にしたもの をBASE64で文字列化したもの
+
+含めるCertificateは1つだけ
+- iOS Distribution (`CODESIGN_KEY_NAME_IOS` で指定したもの)
+
+### P12_PASSWORD
+
+P12ファイルにかけたパスワード
+
+### PROVISIONING_PROFILE
+
+使用するProvisioning ProfileをBASE64で文字列化したもの
+(Profileは、`CODESIGN_PROVISION_NAME_IOS` で指定したもの)
+
+---
 
 ## Mac Catalyst Publishing Secrets
 
