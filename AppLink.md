@@ -5,3 +5,5 @@ trvis://app/open/json?path=https://raw.githubusercontent.com/TetsuOtter/TRViS/ma
 ```
 
 GitHubの仕様で独自Schemaを使用できないため、開きたい際は上記のURIをSafari等で開く。
+
+サンプルに使っているファイルはここ→ https://github.com/TetsuOtter/TRViS/blob/main/TRViS.IO.Tests/Resources/db.sample.json
