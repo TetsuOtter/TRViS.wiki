@@ -39,6 +39,9 @@ P12ファイルにかけたパスワード
 
 参考: https://learn.microsoft.com/en-us/dotnet/maui/mac-catalyst/deployment/publish-app-store
 
+1. Certificateを作成し、`P12_FILE_MAC_BASE64`および`P12_PASSWORD_MAC`を更新
+2. 先ほど作成したCertificateを用いてProvisioning Profileを再生成し、`PROVISIONING_PROFILE_MAC`を更新
+
 ### PROVISIONING_PROFILE_MAC
 
 使用するProvisioning ProfileをBASE64で文字列化したもの
